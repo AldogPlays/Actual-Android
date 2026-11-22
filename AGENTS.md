@@ -41,3 +41,20 @@ Report the commands actually run, their results, and any remaining device checks
 - Lead README with purpose, requirements, and download links; keep implementation details in linked guides.
 - Preserve independent-project attribution, license and third-party notices, and security limitations.
 - Screenshot tables use two columns, 260-pixel previews, descriptive alt text, and links to the full images. The existing screenshots were supplied by the maintainer for publication without editing; do not alter or replace them without a request to do so.
+
+## Agent skills
+
+### Issue tracker
+
+Track issues in GitHub Issues.
+Read `docs/agents/issue-tracker.md` before issue tracker operations.
+
+### Triage labels
+
+Use the five default triage labels.
+Read `docs/agents/triage-labels.md` before triaging issues.
+
+### Domain docs
+
+Use a single-context glossary and ADR layout.
+Read `docs/agents/domain.md` before exploring domain concepts or decisions.
